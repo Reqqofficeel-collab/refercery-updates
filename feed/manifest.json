@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "app": "refercery",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "channel": "stable",
-  "published_at": "2026-12-31T16:17:04Z",
+  "published_at": "2026-12-31T16:28:57Z",
   "notes": "",
   "file": "refercery-plugin.zip",
   "url": "refercery-plugin.zip",
-  "sha256": "fcdbcc176a94b3364faa6ce7026e23468dabbc17fa69414a6768ef6a5b594c1e",
-  "size": 69779,
+  "sha256": "6eb38d56f97d85462164ce5a0c1e1ca5c673fc8c149d8aa26248ef6ed184ae85",
+  "size": 158995,
   "files": [
     {
       "name": "app.js",
-      "size": 58839,
-      "sha256": "5eb8feca640cb36fcb33c71b4f97ea96be1715cb96567298b3d1e384eee158a4"
+      "size": 99321,
+      "sha256": "72a2562ad584ed3946d737c103a3896e346dbb2bfa06674501f0ccdbf6e0acca"
     },
     {
       "name": "bg.wgsl",
@@ -22,13 +22,13 @@
     },
     {
       "name": "init.js",
-      "size": 197888,
-      "sha256": "be15a0ff9f3c8e38e1729edae15ae2b9a757533a0ff0538dd538477078867003"
+      "size": 394003,
+      "sha256": "abcea938bc7e2c89b148250305c49da26c1d38eb3b01d344db2166e7e6281bec"
     },
     {
       "name": "plugin.toml",
       "size": 5071,
-      "sha256": "5e78328415a03e7b642f4179a5a0045098dfd43c830c03b757b0fc8f161cd784"
+      "sha256": "071a3c7eab1b2e6d97a7ab0e18416177230be2635b45d5dd871430f0c5e6ffb5"
     },
     {
       "name": "title.wgsl",
